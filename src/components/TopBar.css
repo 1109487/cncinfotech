@@ -1,0 +1,141 @@
+.top-bar {
+  background-color: var(--text-dark);
+  color: white;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.top-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.top-bar-left span,
+.top-bar-left a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.top-bar-left a:hover {
+  color: var(--primary-color);
+}
+
+.whatsapp-btn {
+  background-color: #25d366;
+  padding: 0.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-btn svg {
+  color: white;
+}
+
+.whatsapp-btn:hover {
+  background-color: #20ba5a;
+  transform: scale(1.1);
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.social-icons a {
+  color: white;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icons a svg {
+  width: 18px;
+  height: 18px;
+}
+
+.social-icons a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.top-bar-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.enroll-now-btn,
+.student-login {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.3rem 1rem;
+  border: 1px solid white;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.enroll-now-btn:hover,
+.student-login:hover {
+  background-color: white;
+  color: var(--text-dark);
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    font-size: 0.8rem;
+  }
+
+  .top-bar-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .top-bar-left,
+  .top-bar-right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .top-bar-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.5rem;
+  }
+
+  .enroll-now-btn,
+  .student-login {
+    width: 100%;
+    text-align: center;
+  }
+}

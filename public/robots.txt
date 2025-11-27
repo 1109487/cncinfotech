@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cncinfotech.in/sitemap.xml
