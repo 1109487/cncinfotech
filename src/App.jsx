@@ -12,7 +12,9 @@ import Gallery from './pages/Gallery'
 import StudentCorner from './pages/StudentCorner'
 import Support from './pages/Support'
 import OurPartners from './pages/OurPartners'
+import CapacityBuilding from './pages/CapacityBuilding'
 import Placements from './pages/Placements'
+import Network from './pages/Network'
 import OnlineCourses from './pages/OnlineCourses'
 import FreeOnlineExam from './pages/FreeOnlineExam'
 
@@ -37,7 +39,9 @@ function App() {
             <Route path="/student-corner" element={<StudentCorner />} />
             <Route path="/support" element={<Support />} />
             <Route path="/our-partners" element={<OurPartners />} />
+            <Route path="/capacity-building" element={<CapacityBuilding />} />
             <Route path="/placements" element={<Placements />} />
+            <Route path="/network" element={<Network />} />
             <Route path="/online-courses" element={<OnlineCourses />} />
             <Route path="/free-online-exam" element={<FreeOnlineExam />} />
           </Routes>

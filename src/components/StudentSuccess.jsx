@@ -10,7 +10,7 @@ const StudentSuccess = () => {
       name: 'Rahul Sharma',
       role: 'Web Developer',
       company: 'Tech Solutions Pvt. Ltd.',
-      photo: '👨‍💻',
+      photo: '/p1.png',
       course: 'MERN Full Stack'
     },
     {
@@ -18,7 +18,7 @@ const StudentSuccess = () => {
       name: 'Priya Singh',
       role: 'Digital Marketing Executive',
       company: 'Digital Agency Inc.',
-      photo: '👩‍💼',
+      photo: '/p2.png',
       course: 'Digital Marketing'
     },
     {
@@ -26,7 +26,7 @@ const StudentSuccess = () => {
       name: 'Amit Kumar',
       role: 'Graphic Designer',
       company: 'Creative Studio',
-      photo: '👨‍🎨',
+      photo: '/p3.png',
       course: 'Graphic Designing'
     },
     {
@@ -34,7 +34,7 @@ const StudentSuccess = () => {
       name: 'Sneha Patel',
       role: 'Software Developer',
       company: 'IT Services Co.',
-      photo: '👩‍💻',
+      photo: '/p4.png',
       course: 'DCA (Programming)'
     },
     {
@@ -42,7 +42,7 @@ const StudentSuccess = () => {
       name: 'Vikash Meena',
       role: 'Accountant',
       company: 'Finance Corp.',
-      photo: '👨‍💼',
+      photo: '/p5.png',
       course: 'DFA (Accounting)'
     },
     {
@@ -50,7 +50,7 @@ const StudentSuccess = () => {
       name: 'Anjali Verma',
       role: 'UI/UX Designer',
       company: 'Design Hub',
-      photo: '👩‍🎨',
+      photo: '/p6.png',
       course: 'Web Designing'
     }
   ]
@@ -87,7 +87,7 @@ const StudentSuccess = () => {
               {getVisibleStories().map(story => (
                 <div key={story.id} className="success-card">
                   <div className="success-photo">
-                    <span className="photo-emoji">{story.photo}</span>
+                    <img src={story.photo} alt={story.name} className="student-image" />
                   </div>
                   <div className="success-content">
                     <h3>{story.name}</h3>

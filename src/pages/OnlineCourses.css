@@ -1,11 +1,12 @@
 .online-courses-page {
-  margin-top: 120px;
+  margin-top: 0;
 }
 
 .online-courses-hero {
   background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
   color: white;
   padding: 80px 0;
+  padding-top: 142px;
   text-align: center;
 }
 

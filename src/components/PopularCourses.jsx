@@ -1,54 +1,21 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { getAllCourses } from '../data/coursesData'
 import './PopularCourses.css'
 
 const PopularCourses = () => {
   const [currentIndex, setCurrentIndex] = useState(0)
 
+  // Get popular courses from coursesData
+  const allCourses = getAllCourses()
   const courses = [
-    {
-      id: 1,
-      name: 'DCA (Versatile)',
-      description: 'Comprehensive computer application course covering all aspects of IT and software.',
-      duration: '6 Months',
-      image: '💻'
-    },
-    {
-      id: 2,
-      name: 'MERN Full Stack',
-      description: 'Master MongoDB, Express, React, and Node.js for complete web development.',
-      duration: '4 Months',
-      image: '🌐'
-    },
-    {
-      id: 3,
-      name: 'Digital Marketing',
-      description: 'Learn SEO, SEM, social media marketing, and digital advertising strategies.',
-      duration: '3 Months',
-      image: '📱'
-    },
-    {
-      id: 4,
-      name: 'Graphic Designing',
-      description: 'Adobe Photoshop, Illustrator, CorelDRAW for professional design work.',
-      duration: '3 Months',
-      image: '🎨'
-    },
-    {
-      id: 5,
-      name: 'Python Programming',
-      description: 'Learn Python from basics to advanced for data science and web development.',
-      duration: '3 Months',
-      image: '🐍'
-    },
-    {
-      id: 6,
-      name: 'RS-CIT',
-      description: 'Rajasthan State Certificate in Information Technology - Government recognized.',
-      duration: '2 Months',
-      image: '🏛️'
-    }
-  ]
+    allCourses.find(c => c.id === 'dca-versatile'),
+    allCourses.find(c => c.id === 'mern-fullstack'),
+    allCourses.find(c => c.id === 'digital-marketing'),
+    allCourses.find(c => c.id === 'graphic-designing'),
+    allCourses.find(c => c.id === 'python'),
+    allCourses.find(c => c.id === 'rs-cit')
+  ].filter(Boolean)
 
   const coursesPerSlide = 3
   const totalSlides = Math.ceil(courses.length / coursesPerSlide)
@@ -76,23 +43,31 @@ const PopularCourses = () => {
           </button>
           <div className="courses-slider">
             <div className="courses-grid">
-              {getVisibleCourses().map(course => (
-                <div key={course.id} className="course-card">
-                  <div className="course-image">
-                    <span className="course-emoji">{course.image}</span>
-                  </div>
-                  <div className="course-content">
-                    <h3>{course.name}</h3>
-                    <p>{course.description}</p>
-                    <div className="course-duration">
-                      <span>⏱️ {course.duration}</span>
+              {getVisibleCourses().map(course => {
+                const imageStyle = course.imageUrl 
+                  ? {
+                      backgroundImage: `url('${course.imageUrl}')`,
+                      backgroundSize: 'cover',
+                      backgroundPosition: 'center',
+                      backgroundRepeat: 'no-repeat'
+                    }
+                  : {
+                      background: 'linear-gradient(135deg, var(--primary-color), var(--secondary-color))'
+                    }
+                
+                return (
+                  <Link key={course.id} to={`/course/${course.id}`} className="course-card">
+                    <div className="course-image" style={imageStyle}>
+                      <div className="course-image-overlay"></div>
                     </div>
-                    <Link to="/courses" className="btn btn-primary">
-                      View Details
-                    </Link>
-                  </div>
-                </div>
-              ))}
+                    <div className="course-content">
+                      <h3>{course.name}</h3>
+                      <p className="course-description">{course.description}</p>
+                      <span className="btn btn-primary">View Details</span>
+                    </div>
+                  </Link>
+                )
+              })}
             </div>
           </div>
           <button className="slider-btn next" onClick={nextSlide} aria-label="Next courses">

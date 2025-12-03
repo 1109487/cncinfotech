@@ -15,7 +15,7 @@
   box-shadow: var(--shadow);
   text-align: center;
   transition: all 0.3s ease;
-  border: 2px solid transparent;
+  border: 1px solid var(--border-color);
 }
 
 .feature-card:hover {
@@ -28,7 +28,7 @@
   width: 80px;
   height: 80px;
   margin: 0 auto 1.5rem;
-  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  background: transparent;
   border-radius: 50%;
   display: flex;
   align-items: center;

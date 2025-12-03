@@ -47,6 +47,29 @@ const CourseDetail = () => {
     }, 3000)
   }
 
+  // Get course image URL - use imageUrl if available
+  const courseImageUrl = course.imageUrl || null
+  
+  // Build background style
+  const heroStyle = {
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat',
+    color: 'white',
+    padding: '60px 0',
+    position: 'relative',
+    minHeight: '400px'
+  }
+  
+  if (courseImageUrl) {
+    // Use image as background with gradient fallback
+    // CSS url() handles spaces in quoted paths
+    heroStyle.backgroundImage = `url('${courseImageUrl}'), linear-gradient(135deg, var(--primary-color), var(--secondary-color))`
+  } else {
+    // Use gradient only
+    heroStyle.background = 'linear-gradient(135deg, var(--primary-color), var(--secondary-color))'
+  }
+
   return (
     <>
       <Helmet>
@@ -54,12 +77,13 @@ const CourseDetail = () => {
         <meta name="description" content={course.description} />
       </Helmet>
       <div className="course-detail-page">
-        <section className="course-detail-hero">
+        <section 
+          className="course-detail-hero"
+          style={heroStyle}
+        >
+          <div className="hero-overlay"></div>
           <div className="container">
             <div className="course-hero-content">
-              <div className="course-image-large">
-                <span className="course-emoji-large">{course.image}</span>
-              </div>
               <div className="course-hero-text">
                 <span className="course-category-badge">{course.category}</span>
                 <h1>{course.name}</h1>

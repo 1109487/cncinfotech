@@ -33,8 +33,8 @@ const TopBar = () => {
               </a>
             </div>
             <div className="top-bar-buttons">
-              <a href="/contact" className="enroll-now-btn">Enroll Now</a>
-              <a href="/student-corner" className="student-login">Student Login</a>
+              <a href="/about" className="student-login">About Us</a>
+              <a href="/contact" className="student-login">Contact Us</a>
             </div>
           </div>
         </div>

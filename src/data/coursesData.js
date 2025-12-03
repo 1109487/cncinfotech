@@ -5,6 +5,7 @@ export const coursesData = {
     name: 'DCA (Versatile)',
     category: 'Diploma Courses',
     image: '💻',
+    imageUrl: '/DCA (Versatile).png',
     description: 'Comprehensive computer application course covering all aspects of IT including programming, designing, and software applications.',
     duration: '6 Months',
     whoCanDo: [
@@ -37,6 +38,7 @@ export const coursesData = {
     name: 'DCA (Professional)',
     category: 'Diploma Courses',
     image: '👔',
+    imageUrl: '/DCA (Professional).png',
     description: 'Professional level computer application training for career advancement.',
     duration: '6 Months',
     whoCanDo: [
@@ -65,6 +67,7 @@ export const coursesData = {
     name: 'DCA (Designer)',
     category: 'Diploma Courses',
     image: '🎨',
+    imageUrl: '/DCA (Designer).png',
     description: 'Specialized course in graphic and web design with industry-standard tools.',
     duration: '6 Months',
     whoCanDo: [
@@ -94,6 +97,7 @@ export const coursesData = {
     name: 'FullStack - MERN',
     category: 'Certificate Courses',
     image: '🌐',
+    imageUrl: '/FullStack - MERN.png',
     description: 'Master MongoDB, Express, React, and Node.js for complete web development.',
     duration: '4 Months',
     whoCanDo: [
@@ -124,6 +128,7 @@ export const coursesData = {
     name: 'Digital Marketing',
     category: 'Certificate Courses',
     image: '📱',
+    imageUrl: '/Digital Marketing.png',
     description: 'Complete digital marketing strategies and tools for modern businesses.',
     duration: '3 Months',
     whoCanDo: [
@@ -153,6 +158,7 @@ export const coursesData = {
     name: 'Graphic Designing',
     category: 'Certificate Courses',
     image: '🖼️',
+    imageUrl: '/Graphic Designing.png',
     description: 'Adobe Photoshop, Illustrator, CorelDRAW for professional design work.',
     duration: '3 Months',
     whoCanDo: [
@@ -182,6 +188,7 @@ export const coursesData = {
     name: 'Python Language',
     category: 'Programming Courses',
     image: '🐍',
+    imageUrl: '/Python Language.png',
     description: 'Python programming from basics to advanced for data science and web development.',
     duration: '3 Months',
     whoCanDo: [
@@ -212,6 +219,7 @@ export const coursesData = {
     name: 'RS-CIT',
     category: 'Government Courses',
     image: '🏛️',
+    imageUrl: '/RS-CIT.png',
     description: 'Rajasthan State Certificate in Information Technology - Government recognized.',
     duration: '2 Months',
     whoCanDo: [
@@ -240,6 +248,7 @@ export const coursesData = {
     name: 'DCA (Finance)',
     category: 'Diploma Courses',
     image: '💰',
+    imageUrl: '/DCA (Finance).png',
     description: 'Financial accounting and management course for finance professionals.',
     duration: '6 Months',
     whoCanDo: [
@@ -268,6 +277,7 @@ export const coursesData = {
     name: 'DCA (Programming)',
     category: 'Diploma Courses',
     image: '💻',
+    imageUrl: '/DCA (Programming).png',
     description: 'Complete programming and software development course.',
     duration: '6 Months',
     whoCanDo: [
@@ -297,6 +307,7 @@ export const coursesData = {
     name: 'DFA (Accounting)',
     category: 'Diploma Courses',
     image: '📊',
+    imageUrl: '/DFA (Accounting).png',
     description: 'Diploma in Financial Accounting - Professional accounting course.',
     duration: '6 Months',
     whoCanDo: [
@@ -325,6 +336,7 @@ export const coursesData = {
     name: 'Web Designing',
     category: 'Certificate Courses',
     image: '🎨',
+    imageUrl: '/Web Designing.png',
     description: 'HTML, CSS, JavaScript, and modern web design principles.',
     duration: '3 Months',
     whoCanDo: [
@@ -354,6 +366,7 @@ export const coursesData = {
     name: 'Java Language',
     category: 'Programming Courses',
     image: '☕',
+    imageUrl: '/Java Language.png',
     description: 'Java programming and development for enterprise applications.',
     duration: '3 Months',
     whoCanDo: [
@@ -383,6 +396,7 @@ export const coursesData = {
     name: 'React Js',
     category: 'Programming Courses',
     image: '⚛️',
+    imageUrl: '/React Js.png',
     description: 'Modern React.js development for building user interfaces.',
     duration: '3 Months',
     whoCanDo: [
@@ -412,6 +426,7 @@ export const coursesData = {
     name: 'RS-CFA',
     category: 'Government Courses',
     image: '📋',
+    imageUrl: '/RS-CFA.png',
     description: 'Rajasthan State Certificate in Financial Accounting - Government recognized.',
     duration: '2 Months',
     whoCanDo: [
@@ -440,6 +455,7 @@ export const coursesData = {
     name: 'RCAE',
     category: 'Government Courses',
     image: '📈',
+    imageUrl: '/RCAE.png',
     description: 'Rajasthan Certificate in Advanced Excel - Master Excel for data analysis.',
     duration: '2 Months',
     whoCanDo: [
@@ -469,6 +485,7 @@ export const coursesData = {
     name: 'RCGD',
     category: 'Government Courses',
     image: '🎨',
+    imageUrl: '/RCGD.png',
     description: 'Rajasthan Certificate in Graphic Designing - Government recognized design course.',
     duration: '3 Months',
     whoCanDo: [
@@ -498,6 +515,7 @@ export const coursesData = {
     name: 'RCDM',
     category: 'Government Courses',
     image: '📱',
+    imageUrl: '/RCDM.png',
     description: 'Rajasthan Certificate in Digital Marketing - Government recognized marketing course.',
     duration: '3 Months',
     whoCanDo: [
@@ -527,6 +545,7 @@ export const coursesData = {
     name: 'Tally Executive',
     category: 'Government Courses',
     image: '💼',
+    imageUrl: '/Tally Executive.png',
     description: 'Expert level Tally ERP 9 course with GST and advanced features.',
     duration: '3 Months',
     whoCanDo: [
@@ -556,6 +575,7 @@ export const coursesData = {
     name: 'Advance Basic Computer Course',
     category: 'Certificate Courses',
     image: '🖥️',
+    imageUrl: '/Advance Basic Computer Course.png',
     description: 'Advanced computer fundamentals and applications for comprehensive IT knowledge.',
     duration: '2 Months',
     whoCanDo: [
@@ -585,6 +605,7 @@ export const coursesData = {
     name: 'Basic Computer Course',
     category: 'Certificate Courses',
     image: '💻',
+    imageUrl: '/Basic Computer Course.png',
     description: 'Foundation course for computer literacy and basic IT skills.',
     duration: '1 Month',
     whoCanDo: [
@@ -614,6 +635,7 @@ export const coursesData = {
     name: 'Advanced Excel',
     category: 'Certificate Courses',
     image: '📊',
+    imageUrl: '/Advanced Excel.png',
     description: 'Master Excel for data analysis, reporting, and advanced business applications.',
     duration: '2 Months',
     whoCanDo: [
@@ -643,6 +665,7 @@ export const coursesData = {
     name: 'CFA (Certificate in Tally + GST)',
     category: 'Certificate Courses',
     image: '📋',
+    imageUrl: '/CFA (Certificate in Tally + GST).png',
     description: 'Complete Tally and GST training for accounting professionals.',
     duration: '3 Months',
     whoCanDo: [
@@ -672,6 +695,7 @@ export const coursesData = {
     name: 'Financial Accounting',
     category: 'Certificate Courses',
     image: '💰',
+    imageUrl: '/Financial Accounting.png',
     description: 'Professional financial accounting course for accounting careers.',
     duration: '3 Months',
     whoCanDo: [
@@ -701,6 +725,7 @@ export const coursesData = {
     name: 'Web Development',
     category: 'Certificate Courses',
     image: '🌐',
+    imageUrl: '/Web Development.png',
     description: 'Full-stack web development training from frontend to backend.',
     duration: '4 Months',
     whoCanDo: [
@@ -730,6 +755,7 @@ export const coursesData = {
     name: 'Data Analytics',
     category: 'Certificate Courses',
     image: '📈',
+    imageUrl: '/Data Analytics.png',
     description: 'Data analysis and visualization techniques for business intelligence.',
     duration: '3 Months',
     whoCanDo: [
@@ -759,6 +785,7 @@ export const coursesData = {
     name: 'C Language',
     category: 'Programming Courses',
     image: '💻',
+    imageUrl: '/C Language.png',
     description: 'Fundamentals of C programming - the foundation of programming.',
     duration: '2 Months',
     whoCanDo: [
@@ -788,6 +815,7 @@ export const coursesData = {
     name: 'C++ Language',
     category: 'Programming Courses',
     image: '⚙️',
+    imageUrl: '/C++ Language.png',
     description: 'Object-oriented programming with C++ for system and application development.',
     duration: '3 Months',
     whoCanDo: [
@@ -817,6 +845,7 @@ export const coursesData = {
     name: 'Node Js',
     category: 'Programming Courses',
     image: '🟢',
+    imageUrl: '/Node Js.png',
     description: 'Server-side JavaScript development with Node.js for backend applications.',
     duration: '3 Months',
     whoCanDo: [
@@ -846,6 +875,7 @@ export const coursesData = {
     name: 'SQL',
     category: 'Programming Courses',
     image: '🗄️',
+    imageUrl: '/SQL.png',
     description: 'Database management and SQL queries for data manipulation and retrieval.',
     duration: '2 Months',
     whoCanDo: [
@@ -875,6 +905,7 @@ export const coursesData = {
     name: 'Data Structures and Algorithms',
     category: 'Programming Courses',
     image: '📚',
+    imageUrl: '/Data Structures and Algorithms.png',
     description: 'DSA for competitive programming and software development interviews.',
     duration: '4 Months',
     whoCanDo: [
@@ -904,6 +935,7 @@ export const coursesData = {
     name: 'Scratch Programming',
     category: 'Programming Courses',
     image: '🎮',
+    imageUrl: '/Scratch Programming.png',
     description: 'Visual programming for beginners - learn programming through games and animations.',
     duration: '1 Month',
     whoCanDo: [
@@ -933,6 +965,7 @@ export const coursesData = {
     name: 'Artificial Intelligence & Machine Learning',
     category: 'Programming Courses',
     image: '🤖',
+    imageUrl: '/Artificial Intelligence & Machine Learning.png',
     description: 'AI and ML fundamentals for future technology careers.',
     duration: '4 Months',
     whoCanDo: [
