@@ -164,18 +164,18 @@ const Contact = () => {
                 </div>
 
                 <div className="map-section">
-                  <h3>Map Integration</h3>
-                  <div className="map-placeholder">
-                    <p>📍 Google Maps Integration</p>
-                    <p>3/322 Near Sabji Mandi, Sector 3, Malviya Nagar, Jaipur 302017</p>
-                    <a
-                      href="https://www.google.com/maps/search/?api=1&query=3/322+Near+Sabji+Mandi,+Sector+3,+Malviya+Nagar,+Jaipur+302017"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-outline"
-                    >
-                      View on Google Maps
-                    </a>
+                  <h3>Reach Us</h3>
+                  <div className="map-container">
+                    <iframe
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.7048288191713!2d75.81444537489283!3d26.849339062812074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db60d735eba59%3A0x1d5189a83a258568!2sCNC%20INFOTECH%20RS-CIT%20Center!5e0!3m2!1sen!2sin!4v1765254382246!5m2!1sen!2sin"
+                      width="100%"
+                      height="450"
+                      style={{ border: 0 }}
+                      allowFullScreen
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      title="CNC Infotech Location"
+                    ></iframe>
                   </div>
                 </div>
               </div>

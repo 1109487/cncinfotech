@@ -3,11 +3,15 @@
 }
 
 .network-hero {
-  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.8), rgba(30, 64, 175, 0.8)), url('/back1.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: white;
   padding: 80px 0;
   padding-top: 142px;
   text-align: center;
+  position: relative;
 }
 
 .network-hero h1 {
@@ -60,29 +64,46 @@
   padding: 2rem;
   border-radius: 12px;
   box-shadow: var(--shadow-lg);
+  overflow: hidden;
 }
 
-.rajasthan-map {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.map-container .leaflet-container {
+  border-radius: 8px;
+  z-index: 1;
 }
 
-.rajasthan-svg {
-  width: 100%;
-  max-width: 600px;
-  height: auto;
+.map-popup {
+  min-width: 250px;
 }
 
-.location-marker {
-  cursor: pointer;
-  transition: all 0.3s ease;
+.map-popup h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  color: var(--primary-color);
+  font-weight: 700;
 }
 
-.location-marker:hover {
-  fill: #c0392b;
-  transform: scale(1.2);
+.map-popup p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.map-popup strong {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.map-popup a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.map-popup a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
 }
 
 .locations-grid {

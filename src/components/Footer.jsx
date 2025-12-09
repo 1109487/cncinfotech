@@ -12,9 +12,10 @@ const Footer = () => {
               CNC Infotech Skill Development Private Limited is a foundation standing strong since 22 years in the business, focusing into software development and IT educational enterprise that firmly believes in empowering young minds with skills and enlightening them with knowledge to be the future leaders.
             </p>
             <div className="social-links">
-              <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer">📘</a>
-              <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
-              <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶️</a>
+              <a href="https://www.facebook.com/cncinfotech1/" aria-label="Facebook" target="_blank" rel="noopener noreferrer">📘</a>
+              <a href="https://www.instagram.com/cnc_infotech/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+              <a href="https://www.linkedin.com/company/cnc-infotech0/?viewAsMember=true" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">💼</a>
+              <a href="https://www.youtube.com/@CNCInfotech/videos" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶️</a>
             </div>
           </div>
 

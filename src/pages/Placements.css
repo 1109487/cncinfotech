@@ -2,6 +2,57 @@
   margin-top: 0;
 }
 
+.capacity-building-hero {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.8), rgba(30, 64, 175, 0.8)), url('/back2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 100px 0;
+  padding-top: 142px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.capacity-building-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+  opacity: 0.3;
+}
+
+.capacity-building-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.capacity-building-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.capacity-building-hero .hero-subtitle {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  opacity: 0.95;
+}
+
+.capacity-building-hero .hero-description {
+  font-size: 1.2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  opacity: 0.9;
+  line-height: 1.8;
+}
+
 .placements-hero {
   background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
   color: white;
@@ -125,6 +176,62 @@
   font-size: 1rem;
   color: var(--text-light);
   font-weight: 600;
+}
+
+.benefits-section {
+  margin: 5rem 0;
+  padding: 3rem 0;
+}
+
+.benefits-section h2 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.benefit-card {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-top: 4px solid var(--primary-color);
+  text-align: center;
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.benefit-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.benefit-card p {
+  font-size: 1rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin: 0;
 }
 
 .services-section {
@@ -670,14 +777,6 @@
   font-size: 1.2rem;
 }
 
-.cta-section {
-  text-align: center;
-  padding: 4rem 2rem;
-  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-  border-radius: 20px;
-  color: white;
-  margin: 5rem 0;
-}
 
 .cta-section h2 {
   font-size: 2.5rem;
@@ -724,6 +823,10 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -742,6 +845,18 @@
 }
 
 @media (max-width: 768px) {
+  .capacity-building-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .capacity-building-hero .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .capacity-building-hero .hero-description {
+    font-size: 1rem;
+  }
+
   .placements-hero h1 {
     font-size: 2.5rem;
   }
@@ -761,6 +876,15 @@
   .stats-highlight {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .benefits-section h2 {
+    font-size: 2rem;
   }
 
   .services-grid {

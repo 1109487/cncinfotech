@@ -44,11 +44,16 @@ const StudentCorner = () => {
                 <p>Important notices and announcements</p>
               </Link>
 
-              <Link to="/student-corner/login" className="corner-card">
+              <a
+                href="https://cncdost.com/newims/student-login.php"
+                className="corner-card"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <div className="corner-icon">🔐</div>
                 <h3>Student Login Panel</h3>
                 <p>Login to access your student portal</p>
-              </Link>
+              </a>
             </div>
           </div>
         </section>

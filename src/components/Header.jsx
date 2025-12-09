@@ -145,7 +145,7 @@ const Header = () => {
               <Link to="/capacity-building">Capacity Building</Link>
               <Link to="/gallery">Gallery</Link>
               <Link to="/student-corner">Student Corner</Link>
-              <Link to="/student-corner" className="login-link">Student Login</Link>
+              <a href="https://cncdost.com/newims/student-login.php" target="_blank" rel="noopener noreferrer" className="login-link">Student Login</a>
               <Link to="#" className="login-link">ITGK Login</Link>
             </nav>
 
@@ -227,7 +227,7 @@ const Header = () => {
               </div>
               
               <div className="mobile-login-buttons">
-                <Link to="/student-corner" onClick={() => setIsMenuOpen(false)} className="login-link">Student Login</Link>
+                <a href="https://cncdost.com/newims/student-login.php" target="_blank" rel="noopener noreferrer" onClick={() => setIsMenuOpen(false)} className="login-link">Student Login</a>
                 <Link to="#" onClick={() => setIsMenuOpen(false)} className="login-link">ITGK Login</Link>
               </div>
             </nav>

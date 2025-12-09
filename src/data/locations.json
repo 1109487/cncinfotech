@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "centerName": "CNC Infotech - Jaipur",
+    "address": "3/322 Near Sabji Mandi, Sector 3, Malviya Nagar, Jaipur 302017",
+    "latitude": 26.8493,
+    "longitude": 75.8144,
+    "contactPerson": "Mr. Rajesh Kumar",
+    "phone": "+91-9649900725",
+    "email": "cncdost@gmail.com"
+  },
+  {
+    "id": 2,
+    "centerName": "CNC Infotech - Ajmer",
+    "address": "123 Main Street, Ajmer, Rajasthan 305001",
+    "latitude": 26.4499,
+    "longitude": 74.6399,
+    "contactPerson": "Mr. Amit Sharma",
+    "phone": "+91-9876543210",
+    "email": "ajmer@cncinfotech.in"
+  },
+  {
+    "id": 3,
+    "centerName": "CNC Infotech - Udaipur",
+    "address": "456 Lake Road, Udaipur, Rajasthan 313001",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "contactPerson": "Ms. Priya Singh",
+    "phone": "+91-9876543211",
+    "email": "udaipur@cncinfotech.in"
+  },
+  {
+    "id": 4,
+    "centerName": "CNC Infotech - Kota",
+    "address": "789 Education Hub, Kota, Rajasthan 324001",
+    "latitude": 25.2138,
+    "longitude": 75.8648,
+    "contactPerson": "Mr. Vikash Meena",
+    "phone": "+91-9876543212",
+    "email": "kota@cncinfotech.in"
+  },
+  {
+    "id": 5,
+    "centerName": "CNC Infotech - Jodhpur",
+    "address": "321 Fort Road, Jodhpur, Rajasthan 342001",
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "contactPerson": "Mr. Rahul Verma",
+    "phone": "+91-9876543213",
+    "email": "jodhpur@cncinfotech.in"
+  },
+  {
+    "id": 6,
+    "centerName": "CNC Infotech - Bikaner",
+    "address": "654 Heritage Street, Bikaner, Rajasthan 334001",
+    "latitude": 28.0229,
+    "longitude": 73.3119,
+    "contactPerson": "Ms. Sneha Patel",
+    "phone": "+91-9876543214",
+    "email": "bikaner@cncinfotech.in"
+  }
+]
+

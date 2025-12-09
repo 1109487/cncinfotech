@@ -134,7 +134,7 @@ const CapacityBuilding = () => {
         <meta name="description" content="Explore job opportunities at CNC Infotech. Apply for positions like Backend Developer, Digital Marketing Executive, Frontend Developer, Graphic Designer, Accountant, and Computer Operator." />
       </Helmet>
       <div className="placements-page">
-        <section className="placements-hero">
+        <section className="capacity-building-hero">
           <div className="container">
             <h1>Capacity Building</h1>
             <p className="hero-subtitle">Join Our Team & Build Your Career</p>
@@ -193,11 +193,7 @@ const CapacityBuilding = () => {
               <div className="jobs-grid">
                 {jobPositions.map(job => (
                   <div key={job.id} className="job-card">
-                    <div className="job-badge">New</div>
                     <div className="job-header">
-                      <div className="job-icon-wrapper">
-                        <span className="job-icon">{job.icon}</span>
-                      </div>
                       <div className="job-title-section">
                         <h3>{job.title}</h3>
                         <div className="job-meta">
